@@ -1,0 +1,14 @@
+.rhlx-netpct-cell,
+.rhlx-netpct-header {
+  min-width: 7ch;
+  pointer-events: none;
+  user-select: none;
+}
+
+.rhlx-cash-pct {
+  display: inline-block;
+  margin-left: 6px;
+  color: var(--colors-neutral-fg2, rgba(255, 255, 255, 0.75));
+  pointer-events: none;
+  white-space: nowrap;
+}

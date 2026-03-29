@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Robinhood Legend Net Worth Percent",
+  "version": "0.1.0",
+  "description": "Adds % of net worth for each position and cash on Robinhood Legend.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://robinhood.com/legend/*",
+        "https://*.robinhood.com/legend/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

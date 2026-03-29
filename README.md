@@ -7,6 +7,19 @@ This browser extension adds two small read-only helpers to the Robinhood Legend 
 
 Think of it like putting a transparent sticky note on top of the page. It helps you read the page differently, but it does not press buttons, place trades, move money, or change your account.
 
+![Illustrative preview](assets/preview.svg)
+
+Illustration only. This image is a hand-made preview for the repository page, not a screenshot from a real account.
+
+## Quick Download
+
+If you just want the extension package:
+
+- Go to the [Releases](https://github.com/wcwishson/Robinhood-Legend-Net-Worth-Percentage-Column/releases) page
+- Download the latest `.zip` asset
+- Unzip it
+- Load the unzipped folder in Chrome using `chrome://extensions`
+
 ## What It Does
 
 When you open Robinhood Legend, the extension:
@@ -86,9 +99,14 @@ Important legal and practical notes:
 - If you copy, fork, modify, or install code from other people based on this project, you do so at your own risk.
 - The maintainers of this repository are not responsible for losses, damages, or account issues arising from modified versions, third-party forks, malicious code, or misuse.
 
+## License
+
+This project is released under the MIT License. See `LICENSE`.
+
 ## Files In This Repository
 
 - `manifest.json`: tells Chrome how to load the extension
 - `content.js`: reads displayed values from the page and adds the percentage labels
 - `styles.css`: keeps the added labels visually aligned with Robinhood Legend
 - `RELEASE_NOTES.md`: user-facing summary of changes by version
+- `assets/preview.svg`: illustrative preview image used on the GitHub repository page

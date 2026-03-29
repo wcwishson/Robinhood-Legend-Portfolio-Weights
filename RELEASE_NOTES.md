@@ -1,5 +1,22 @@
 # Release Notes
 
+## Version 1.0.1
+
+Small polish release for easier sharing and installation.
+
+### What Changed For Users
+
+- Added a downloadable `.zip` package to the GitHub release flow
+- Added clearer install instructions for non-technical users
+- Added a license file so reuse terms are explicit
+- Added a privacy-safe illustrated preview to the repository page
+
+### What Stayed The Same
+
+- The extension still only adds display-only percentage labels
+- It still does not trade, move money, edit positions, or hide Robinhood values
+- It still does not provide investment advice
+
 ## Version 1.0.0
 
 First public version of the extension.

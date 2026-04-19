@@ -4,6 +4,7 @@ This browser extension adds two small read-only helpers to the Robinhood Legend 
 
 - A `% NW` column in the `Positions` table so you can see how large each position is relative to your total net worth
 - A cash percentage next to `Cash` on the left side so you can see how much of your net worth is currently held in cash
+- A top-bar portfolio performance percentage versus the most recent regular trading-day `4:00 PM ET` close
 
 Think of it like putting a transparent sticky note on top of the page. It helps you read the page differently, but it does not press buttons, place trades, move money, or change your account.
 
@@ -29,6 +30,7 @@ When you open Robinhood Legend, the extension:
 - Calculates `Mkt val / total net worth`
 - Displays the result as a new `% NW` column
 - Reads the `Cash` amount and shows `Cash / total net worth` next to the `Cash` label
+- Observes Robinhood Legend's own portfolio chart response and, when available, shows current portfolio performance versus the most recent regular trading-day `4:00 PM ET` chart point
 
 ## What It Does Not Do
 
@@ -40,6 +42,7 @@ This extension does not:
 - hide or censor Robinhood's native numbers
 - send your portfolio data to a server
 - request broad browser permissions
+- make extra Robinhood API calls for the performance feature
 - provide investment advice or tell you what to buy or sell
 
 ## Safety And Transparency
@@ -51,6 +54,7 @@ This project is intentionally simple and transparent:
 - `manifest.json` does not request privileged permissions
 - The logic lives in `content.js`, which only reads the page and inserts its own percentage labels
 - The extension marks its own injected elements and updates only those elements
+- The previous-close performance feature reads Robinhood Legend's already-loaded chart response in the browser; it does not upload that data anywhere
 - There is no code for account actions, order routing, keystroke capture, analytics, ads, or network uploads
 
 If you want to inspect it yourself, the two main files to look at are:
@@ -77,12 +81,16 @@ You do not need to publish this to the Chrome Web Store to use it yourself.
 3. Make sure the `Mkt val` column is visible, because the extension uses that displayed value to calculate `% NW`.
 4. Look for the new `% NW` column beside `Mkt val`.
 5. Look for the cash percentage shown next to `Cash` in the left panel.
+6. Look for the `vs 4pm ET` percentage beside the top performance/status pill when the chart data is available.
 
 ## Good To Know
 
 - The numbers update based on the live values already shown on your screen.
 - The extension depends on Robinhood Legend's page layout. If Robinhood changes the layout, the extension may need an update.
 - The `% NW` feature relies on the `Mkt val` column being visible.
+- The `vs 4pm ET` feature relies on Robinhood Legend's day portfolio chart response being available.
+- The `vs 4pm ET` feature accounts for US Eastern daylight saving time and common NYSE full-day market holidays/weekends.
+- If the exact 4pm-equivalent chart point cannot be found confidently, the extension hides the added percentage instead of guessing.
 - This is designed as a visual aid, not a portfolio management system.
 
 ## Disclaimer

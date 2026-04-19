@@ -1,23 +1,5 @@
 # Release Notes
 
-## Version 1.1.0
-
-Adds an optional top-bar portfolio performance helper.
-
-### What You Can Do With It
-
-- See portfolio performance versus the most recent regular trading-day `4:00 PM ET` portfolio value
-- Keep the existing `% NW` positions column
-- Keep the existing cash percentage beside the `Cash` label
-
-### Safety And Reliability Notes
-
-- The new percentage is display-only
-- The extension observes Robinhood Legend's already-loaded day chart response
-- It does not make extra Robinhood API calls for this feature
-- It accounts for US Eastern summer/winter time and common NYSE full-day holidays/weekends
-- If the matching 4pm chart point is missing, the extension shows nothing instead of guessing
-
 ## Version 1.0.1
 
 Small polish release for easier sharing and installation.

@@ -12,22 +12,3 @@
   pointer-events: none;
   white-space: nowrap;
 }
-
-.rhlx-close-performance-pct {
-  display: inline-flex;
-  align-items: center;
-  margin-left: 8px;
-  color: var(--colors-neutral-fg2, rgba(255, 255, 255, 0.75));
-  font: inherit;
-  pointer-events: none;
-  user-select: none;
-  white-space: nowrap;
-}
-
-.rhlx-close-performance-pct[data-rhlx-direction="positive"] {
-  color: var(--colors-positive-fg, #00c805);
-}
-
-.rhlx-close-performance-pct[data-rhlx-direction="negative"] {
-  color: var(--colors-negative-fg, #ff5000);
-}

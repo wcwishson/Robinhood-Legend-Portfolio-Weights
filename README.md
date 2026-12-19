@@ -1,24 +1,14 @@
 # Robinhood Legend Net Worth Percentage Column
 
-This browser extension adds two small read-only helpers to the Robinhood Legend page:
+See what share of your net worth is in each position without leaving Robinhood Legend. This free Chrome extension adds **% NW** next to **Mkt val** in the Positions table and shows your cash percentage beside **Cash**.
 
-- A `% NW` column in the `Positions` table so you can see how large each position is relative to your total net worth
-- A cash percentage next to `Cash` on the left side so you can see how much of your net worth is currently held in cash
+For example, a $500 position with $10,000 in total net worth shows as **5%**. The extension uses the numbers already visible on the page. It can’t place trades and doesn’t upload your portfolio.
 
-Think of it like putting a transparent sticky note on top of the page. It helps you read the page differently, but it does not press buttons, place trades, move money, or change your account.
+**[Download the Chrome extension (ZIP)](https://github.com/wcwishson/Robinhood-Legend-Net-Worth-Percentage-Column/releases/download/v1.0.1/Robinhood-Legend-Net-Worth-Percentage-Column-v1.0.1.zip)** · [Latest release](https://github.com/wcwishson/Robinhood-Legend-Net-Worth-Percentage-Column/releases/latest) · [Install in Chrome](#install-in-chrome)
 
-![Illustrative preview](assets/preview.svg)
+![Illustration of the position weights and cash percentage in Robinhood Legend](assets/preview.svg)
 
-Illustration only. This image is a hand-made preview for the repository page, not a screenshot from a real account.
-
-## Quick Download
-
-If you just want the extension package:
-
-- Go to the [Releases](https://github.com/wcwishson/Robinhood-Legend-Net-Worth-Percentage-Column/releases) page
-- Download the latest `.zip` asset
-- Unzip it
-- Load the unzipped folder in Chrome using `chrome://extensions`
+*Illustration with sample data. This independent extension is unaffiliated with Robinhood.*
 
 ## What It Does
 
@@ -60,14 +50,12 @@ If you want to inspect it yourself, the two main files to look at are:
 
 ## Install In Chrome
 
-You do not need to publish this to the Chrome Web Store to use it yourself.
-
-1. Download or clone this repository to your computer.
+1. Download the extension ZIP above and extract it to a folder you can keep.
 2. Open Chrome.
 3. Go to `chrome://extensions`.
 4. Turn on `Developer mode` in the top-right corner.
 5. Click `Load unpacked`.
-6. Select the folder containing this project.
+6. Select the extracted folder containing `manifest.json`. Leave the folder in place while the extension is installed.
 7. Refresh your Robinhood Legend tab.
 
 ## How To Use It

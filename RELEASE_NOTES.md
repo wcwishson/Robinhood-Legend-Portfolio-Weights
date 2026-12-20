@@ -1,5 +1,9 @@
 # Release Notes
 
+## Version 1.0.2
+
+The extension now appears as **Portfolio Weights for Robinhood Legend** in Chrome. Your position and cash percentages work as before. No new permissions are required.
+
 ## Version 1.0.1
 
 Small polish release for easier sharing and installation.

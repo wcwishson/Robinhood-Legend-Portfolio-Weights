@@ -1,10 +1,10 @@
-# Robinhood Legend Net Worth Percentage Column
+# Portfolio Weights for Robinhood Legend
 
 See what share of your net worth is in each position without leaving Robinhood Legend. This free Chrome extension adds **% NW** next to **Mkt val** in the Positions table and shows your cash percentage beside **Cash**.
 
 For example, a $500 position with $10,000 in total net worth shows as **5%**. The extension uses the numbers already visible on the page. It can’t place trades and doesn’t upload your portfolio.
 
-**[Download the Chrome extension (ZIP)](https://github.com/wcwishson/Robinhood-Legend-Net-Worth-Percentage-Column/releases/download/v1.0.1/Robinhood-Legend-Net-Worth-Percentage-Column-v1.0.1.zip)** · [Latest release](https://github.com/wcwishson/Robinhood-Legend-Net-Worth-Percentage-Column/releases/latest) · [Install in Chrome](#install-in-chrome)
+**[Download the Chrome extension (ZIP)](https://github.com/wcwishson/Robinhood-Legend-Portfolio-Weights/releases/download/v1.0.2/Robinhood-Legend-Portfolio-Weights-v1.0.2.zip)** · [Latest release](https://github.com/wcwishson/Robinhood-Legend-Portfolio-Weights/releases/latest) · [Install in Chrome](#install-in-chrome)
 
 ![Illustration of the position weights and cash percentage in Robinhood Legend](assets/preview.svg)
 
@@ -48,7 +48,11 @@ If you want to inspect it yourself, the two main files to look at are:
 - `manifest.json`
 - `content.js`
 
-## Install In Chrome
+## Install in Chrome
+
+**Already using Robinhood Legend Net Worth Percentage Column?** Copy the updated files into your existing extension folder, click **Reload** on its card in `chrome://extensions`, then refresh Legend. You only need one copy.
+
+**First installation**
 
 1. Download the extension ZIP above and extract it to a folder you can keep.
 2. Open Chrome.

@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Robinhood Legend Net Worth Percent",
-  "version": "1.0.1",
-  "description": "Adds % of net worth for each position and cash on Robinhood Legend.",
+  "name": "Portfolio Weights for Robinhood Legend",
+  "version": "1.0.2",
+  "description": "Show each position and cash balance as a percentage of net worth in Robinhood Legend. Independent, read-only extension.",
   "content_scripts": [
     {
       "matches": [
